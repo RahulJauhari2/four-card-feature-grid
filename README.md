@@ -47,8 +47,9 @@ Placing cards in exact rows and columns using grid-column and grid-row.
 
 ### Links
 
-- Solution URL: [Add solution URL here](https://your-solution-url.com)
-- Live Site URL: [Add live site URL here](https://your-live-site-url.com)
+
+- Solution URL: [solution url](https://github.com/RahulJauhari2/four-card-feature-grid)
+- Live Site URL: [Add live site URL here](https://rahuljauhari2.github.io/four-card-feature-grid/)
 
 ## My process
 step 1: Mobile design
@@ -88,7 +89,7 @@ debugging
 
 - Website - [Rahul jauhari](https://rahuljauhari2.github.io/social-links-profile/)
 - Frontend Mentor - [@RahulJauhari2](https://www.frontendmentor.io/profile/RahulJauhari2)
-- Twitter - [@Rahul_jauhari87]()https://x.com/Rahul_jauhari87
+- Twitter - [@Rahul_jauhari87](https://x.com/Rahul_jauhari87)
 
 
 ## Acknowledgments
