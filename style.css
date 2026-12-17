@@ -35,7 +35,7 @@ body {
 }
 main {
     font-family: var(--ff);
-    width: 375px;
+    max-width: 375px;
     margin: 0 auto;
     padding: calc(var(--space)* 3);
     
