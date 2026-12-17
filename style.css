@@ -31,10 +31,10 @@
 }
 body {
     background-color:hsl(0, 0%, 98%);
+    font-family: var(--ff);
 
 }
 main {
-    font-family: var(--ff);
     max-width: 375px;
     margin: 0 auto;
     padding: calc(var(--space)* 3);
